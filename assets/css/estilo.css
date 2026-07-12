@@ -1,0 +1,125 @@
+
+
+.btn-custom{
+	color: white;
+	border-radius: 500px;
+	-webkit-border-radius:500px;
+	-moz-border-radius:500px;
+	padding: 10px 35px;
+	margin: 0px 15px;
+	text-transform: uppercase;
+}
+.baixo{
+	margin-bottom: 250px;
+}
+
+footer{
+   
+    padding: 50px 0px 20px 0px;
+    position: relative;
+  }
+  #rodape a{
+    color: rgb(104, 100, 100);
+    text-decoration: none;
+  }
+  #rodape a:hover{
+    background: none;
+    color: rgb(156, 158, 160);
+  }
+  #rodape h4{
+    color: #000000;
+    font-size: 14px;
+    text-transform: uppercase;
+    
+  }
+ 
+  .btn1{
+    margin-bottom: 10px;
+    width: 100px;
+  }
+  .btn-veiculo{
+    min-width:200px;
+  }
+  p{
+    text-align:justify;
+    text-indent:50px;
+    color: #000;
+    font-size: 14px;
+    font-family:Arial, Helvetica, sans-serif;
+  
+  }
+
+  .p1{
+    text-align:justify;
+    text-indent:50px;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-family:Arial, Helvetica, sans-serif;
+  
+  }
+  .link-nav{
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-family: sans-serif;
+  }
+  h2,h4{
+    font-weight: 600;
+    font-family: arial,sans-serif;
+    font-size: 20px;
+  }
+  
+  #rodape a:hover {
+    color: rgb(7, 103, 187);
+    font-size: 44;
+  }
+
+  .btn-111{
+
+    color: white;
+/*     
+    border-radius: 500px;
+    -webkit-border-radius:500px;
+    -moz-border-radius:500px;
+    padding: 10px 35px;
+    margin: 0px 15px; */
+    text-transform: uppercase;
+    font-family:arial,sans-serif;
+  }
+  .btn-cor1{
+   background-color:#1f77fa;
+
+  }
+  .btn-cor2{
+    /* background-color: rgb(13, 138, 248); */
+
+    background-color: #1669e7;
+ 
+   }
+ 
+   #cond{
+    text-transform: uppercase;
+    font-size: 40px;
+    font-family:garamond;
+  
+   }
+
+   .formatar-texto{
+        color: #000;
+    font-size: 14px;
+    font-family:Arial, Helvetica, sans-serif;
+   }
+
+   .text-tabela{
+   font-size: 12px;
+   /* font-family: Arial, Helvetica, sans-serif  ; */
+   }
+
+   .color-tabela{
+   background-color: #0d6efd;
+   color: white;
+   }
+   .margin-1{
+    margin-top: 80px;
+    text-decoration: none;
+   }
